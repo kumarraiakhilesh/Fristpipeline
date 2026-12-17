@@ -23,7 +23,7 @@ resource "azurerm_resource_group" "rojy1" {
 
 resource "azurerm_resource_group" "rojy2" {
   name="M2"
-  location="centralindia"
+  location="West Europe"
 }
 resource "azurerm_resource_group" "rojy3" {
   name="M3"
